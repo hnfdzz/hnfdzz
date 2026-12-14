@@ -1,141 +1,66 @@
-<div align="center">
+<div align="left">
 
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:0f172a&height=220&section=header&text=Hanif%20Hafidz%20Abdurrahman&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20IT%20Student&descAlignY=58&descSize=18&descColor=94a3b8" width="100%"/>
+# Hanif Hafidz Abdurrahman
+**Fullstack Developer & Product Researcher · President University**
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=650&height=30&lines=IT+Student+%40+President+University;Building+SpendWise+Studio+%F0%9F%92%B8;Fullstack+Dev+%7C+Next.js+%2B+TypeScript;Exhibition+PIC+%40+Compsphere+2026" alt="Typing SVG"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/hanif-abdurrahman-243b4736a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.instagram.com/hnfdzz_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="mailto:abdurrahmanhaniff39@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+[![Portfolio](https://img.shields.io/badge/Hanif.dev-Portfolio_Website-3B82F6?style=flat-square&logo=vercel&logoColor=white)](https://hanif-portfolio-website.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hanif_Abdurrahman-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanif-abdurrahman-243b4736a/)
+[![Email](https://img.shields.io/badge/Email-abdurrahmanhaniff39%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:abdurrahmanhaniff39@gmail.com)
 
 </div>
 
-<br/>
+---
 
-## About Me
+### About Me
 
-I'm an **Information Technology student** at President University (Batch 2025), currently building fullstack products that blend clean architecture with polished, premium UI/UX. Outside the codebase, I'm active in **PUFA Compsci**, serving as **Exhibition Division PIC for Compsphere 2026**: the faculty's flagship annual hackathon.
+Software developer and product researcher at **President University** focusing on fullstack web applications, distributed microservice architectures, applied AI/Computer Vision, and embedded signal processing. I combine structured, maintainable code with product governance and large-scale event leadership.
 
-- Currently building **SpendWise Studio**, a fullstack financial tracking app (Next.js, Prisma, PostgreSQL)
-- Also shipping an **E-Cafe ordering system** with a strict four color design system
-- Deepening my math foundations for ML (linear algebra to SVD, eigenvalues)
-- Organizing **Compsphere 2026**, PUFA Compsci's flagship hackathon
-- Ask me about backend architecture, chaos engineering, or Streamlit dashboards
-- Fun fact: I care as much about pixel perfect UI as I do about clean backend logic
+- **Current Role:** **Product & Regulatory Researcher** at **Pharmasis** *(AI-Powered Health Information Platform)* — leading healthcare software compliance, clinical governance benchmarking, and AI product safety frameworks.
+- **Leadership:** **Director of Exhibition** & **Hackathon Committee Member** for **Compsphere 2026** *(PUFA Computer Science, President University)*.
+- **Active Build:** Developing **GestureDesk** (local-first real-time hand gesture recognition & desktop automation) and **EyeRish-AI**.
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:1e293b&height=3&section=header" width="100%"/>
-</div>
+---
 
-## Tech Stack
+### Core Languages
 
-<div align="center">
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+</p>
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=py,c,cpp,js,ts,rust&theme=dark" />
+---
 
-**Frontend & Frameworks**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html&theme=dark" />
+### Featured Projects
 
-**Backend & Data**
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,prisma,redis&theme=dark" />
+| Project | Domain | Architecture & Engineering Focus |
+| :--- | :--- | :--- |
+| **EyeRish-AI** | `AI & Healthcare` | Computer Vision & Deep Learning prototype (EfficientNetB0) for early Diabetic Retinopathy grading (ICDR/ETDRS 0–4) with FastAPI integration. |
+| **SpendWise Studio** | `Fullstack Web` | Financial tracking platform featuring secure authentication, relational schema modeling, and real-time spending analytics. |
+| **ResiliOps** | `Systems & Cloud` | Microservice resilience and chaos engineering dashboard implementing a Redis-backed circuit breaker for system fault tolerance. |
+| **WeeView** | `Embedded & IoT` | WiFi Channel State Information (CSI) system for non-intrusive human presence detection and pose estimation on ESP32-S3. |
+| **E-Cafe System** | `Web & UI/UX` | Interactive cafe ordering platform built with a custom four-color visual identity system and end-to-end order workflows. |
+| **GestureDesk** *(In Progress)* | `Computer Vision` | Real-time browser hand tracking (MediaPipe) bridged via WebSocket to a local FastAPI Windows automation agent. |
 
-**Tools & Platforms**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,vscode,linux,docker&theme=dark" />
+---
 
-</div>
+### Experience & Key Credentials
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:1e293b&height=3&section=header" width="100%"/>
-</div>
+- **Product & Regulatory Researcher — Pharmasis** *(Jul 2026 – Present)*  
+  Leading healthcare software compliance, international clinical governance benchmarking, and product safety evaluation frameworks (*MediCheck, MediFacts, MediCombo*).
+- **Director of Exhibition & Hackathon Committee — Compsphere 2026** *(PUFA Computer Science)*  
+  Directed the main exhibition showcase at AEON Deltamas and supported execution of an international-scale hackathon.
+- **Certificate of Accomplishment — Hacktiv8 Indonesia** *(2026)*  
+  Certified completion of intensive software engineering and technical competency evaluation.
+- **Delegate — AIESEC Future Leaders (Winter Peak)** *(President University)*  
+  Selected delegate for strategic real-world case simulation and cross-functional team leadership.
+- **1st Runner-Up (Juara Harapan 1) — National LDBI Debate Championship** *(SMENTION 2023)*  
+  National-level competitive debate recognition demonstrating structured critical thinking and public communication.
 
-## Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-### SpendWise Studio
-Fullstack financial tracking web app with secure auth and real time insights.
-
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `NextAuth`
-
-</td>
-<td width="50%">
-
-### E-Cafe System
-Cafe ordering platform with a custom four color design system.
-
-`Next.js` `TypeScript` `Tailwind CSS`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ResiliOps
-Microservice resilience & chaos engineering dashboard with a circuit breaker backed by Redis.
-
-`FastAPI` `Redis` `Next.js`
-
-</td>
-<td width="50%">
-
-### WeeView
-WiFi CSI based human presence detection & pose estimation on ESP32-S3.
-
-`Rust` `ESP32-S3` `Signal Processing`
-
-</td>
-</tr>
-</table>
-
-</div>
+---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:1e293b&height=3&section=header" width="100%"/>
-</div>
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/hnfdzz/hnfdzz/output/github-contribution-grid-snake.svg" alt="Contribution Snake animation"/>
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:1e293b&height=3&section=header" width="100%"/>
-</div>
-
-## GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=hnfdzz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&icon_color=38BDF8&text_color=c9d1d9&count_private=true" alt="hnfdzz's GitHub stats"/>
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hnfdzz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38BDF8&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=hnfdzz&theme=tokyonight&hide_border=true&background=0d1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:0f172a&height=100&section=footer"/>
-
+  <sub>Explore live demos, architecture details, and case studies at <a href="https://hanif-portfolio-website.vercel.app/">hanif-portfolio-website.vercel.app</a></sub>
 </div>
