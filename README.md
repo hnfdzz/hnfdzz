@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=240&section=header&text=Hanif%20Hafidz%20Abdurrahman&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Fullstack%20Developer%20%26%20Product%20Researcher%20%C2%B7%20President%20University&descAlignY=58&descSize=18" alt="Hanif Hafidz Abdurrahman" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=200&section=header&text=Hanif%20Hafidz%20Abdurrahman&fontSize=44&fontColor=ffffff&fontAlignY=38" alt="Hanif Hafidz Abdurrahman" />
+
+### Fullstack Developer & Product Researcher · President University
 
 <a href="https://github.com/hnfdzz">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=3B82F6&center=true&vCenter=true&width=760&height=48&lines=Fullstack+Developer+%26+Product+Researcher;Product+%26+Regulatory+Researcher+at+Pharmasis;Director+of+Exhibition+%C2%B7+Compsphere+2026;Building+GestureDesk+and+EyeRish-AI" alt="Typing intro" />
